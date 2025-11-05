@@ -1,0 +1,77 @@
+{
+  "name": "Trip",
+  "description": "User's saved trip plans with detailed itinerary",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Trip title"
+    },
+    "user_id": {
+      "type": "string",
+      "description": "ID of the user who created the trip"
+    },
+    "from_location": {
+      "type": "string",
+      "description": "Starting location"
+    },
+    "to_locations": {
+      "type": "array",
+      "description": "Destination locations",
+      "items": {
+        "type": "string"
+      }
+    },
+    "duration_days": {
+      "type": "number",
+      "description": "Trip duration in days"
+    },
+    "travelers_count": {
+      "type": "number",
+      "description": "Number of travelers"
+    },
+    "transport_mode": {
+      "type": "string",
+      "description": "Mode of transport"
+    },
+    "interests": {
+      "type": "array",
+      "description": "Travel interests",
+      "items": {
+        "type": "string"
+      }
+    },
+    "itinerary": {
+      "type": "string",
+      "description": "Detailed AI-generated itinerary"
+    },
+    "estimated_budget": {
+      "type": "number",
+      "description": "Estimated trip cost"
+    },
+    "hotels": {
+      "type": "array",
+      "description": "Recommended hotels",
+      "items": {
+        "type": "object"
+      }
+    },
+    "attractions": {
+      "type": "array",
+      "description": "Recommended attractions",
+      "items": {
+        "type": "object"
+      }
+    },
+    "local_cuisine": {
+      "type": "array",
+      "description": "Local food recommendations",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "description": "Whether trip is marked as favorite"
+    }
+  }
+}

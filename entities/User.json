@@ -1,0 +1,37 @@
+{
+  "name": "User",
+  "description": "Extended user entity with travel preferences and profile information",
+  "properties": {
+    "phone": {
+      "type": "string",
+      "description": "User's phone number"
+    },
+    "age": {
+      "type": "number",
+      "description": "User's age"
+    },
+    "city": {
+      "type": "string",
+      "description": "User's home city"
+    },
+    "state": {
+      "type": "string",
+      "description": "User's home state"
+    },
+    "travel_preferences": {
+      "type": "array",
+      "description": "User's travel interests and preferences",
+      "items": {
+        "type": "string"
+      }
+    },
+    "preferred_transport": {
+      "type": "string",
+      "description": "Preferred mode of transport (flight, train, bus, car)"
+    },
+    "budget_range": {
+      "type": "string",
+      "description": "Budget preference (budget, mid-range, luxury)"
+    }
+  }
+}

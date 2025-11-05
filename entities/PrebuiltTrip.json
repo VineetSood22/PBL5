@@ -1,0 +1,56 @@
+{
+  "name": "PrebuiltTrip",
+  "description": "Pre-built trip templates for popular destinations",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Trip template title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Trip description"
+    },
+    "destinations": {
+      "type": "array",
+      "description": "Destinations covered",
+      "items": {
+        "type": "string"
+      }
+    },
+    "duration_days": {
+      "type": "number",
+      "description": "Recommended duration"
+    },
+    "category": {
+      "type": "string",
+      "description": "Trip category (adventure, cultural, spiritual, beach, etc.)"
+    },
+    "difficulty_level": {
+      "type": "string",
+      "description": "Trip difficulty (easy, moderate, challenging)"
+    },
+    "best_season": {
+      "type": "string",
+      "description": "Best time to visit"
+    },
+    "highlights": {
+      "type": "array",
+      "description": "Trip highlights",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_cost": {
+      "type": "number",
+      "description": "Estimated cost per person"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Trip image URL"
+    },
+    "detailed_itinerary": {
+      "type": "string",
+      "description": "Detailed day-wise itinerary"
+    }
+  }
+}
